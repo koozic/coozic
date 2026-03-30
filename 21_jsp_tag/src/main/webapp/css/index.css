@@ -1,0 +1,54 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header */
+.header{
+    background:green;
+    color:yellow;
+    padding:15px;
+}
+
+/* 3단 레이아웃 영역 */
+.container{
+    display:flex;
+    min-height:500px;
+}
+
+/* 왼쪽 메뉴 */
+.nav{
+
+
+    width:200px;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+/* 가운데 컨텐츠 */
+.main{
+    flex:1;
+    padding:20px;
+}
+
+/* 오른쪽 영역 */
+.aside{
+    width:200px;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+/* footer */
+.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.nav a{
+    display:block;
+    margin-bottom:10px;
+    text-decoration:none;
+    color:#333;
+}

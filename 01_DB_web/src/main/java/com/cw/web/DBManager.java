@@ -1,0 +1,31 @@
+package com.cw.web;
+
+import java.sql.*;
+
+public class DBManager {
+    public static Connection connet() throws SQLException {
+        String url="jdbc:oracle:thin:@10.1.82.127:1521:XE";
+        return DriverManager.getConnection(url,"c##cw1004","cw1004");
+
+
+
+    }
+    public static void close(Connection con,  PreparedStatement ps,ResultSet rs ){
+        try {
+            if(rs!=null){
+                rs.close();
+            }
+            ps.close();
+            con.close();
+
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
+
+
+
+    }
+
+
+}
